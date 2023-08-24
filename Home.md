@@ -12,5 +12,8 @@
 ### 無限ループするようにした
 実際の業務で使用する場面を想定し、`no` を入力する（＝ 業務終了時）まで無限ループするようにした。
 
+### clear console するようにした
+表示が残っていると煩雑なので、各年齢帯の入力を終えるごとに clear console するようにした
+
 ## 参考リンク
 [実装時参考ページ集 - one-tab](https://www.one-tab.com/page/TxpOHwGXS0iUO7aUUydDTg)
